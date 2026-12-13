@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontes em CSS</title>
+    <style>
+        body{
+            font-family: Verdana, Arial, sans-serif;
+            /*
+            Medidas absolutas
+            cm(centimetro), mn(milimetro), in(polegada), px(pixel), pt(ponto), pc(paica)
+            Medidas relativas
+            em (medida relativa ao tamnho atual da fonte, é relativo a altura M maisculo de uma fonte), ex(altura x da fonte(video sobre fontes)) rem (relativo a fonte que está configurada no body) vw(é relativo a largura da tela de visualização), vh (relativo a altura da tela de visualização), %
+            */
+            font-size: 1.5em;
+
+        }
+        h1{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bolder;
+            font-size: 3em;
+            font-style: italic;
+
+            /* propiedade shorthand 
+            font -> font-style -> font-weight -> font-size -> font-famil
+            E isso vira isso */
+            font: italic bolder 3em arial, helvetica, sans-serif;
+        }
+        h2{
+            font: bolder 2em arial, helvetica, sans-serif;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Trabalhando com fontes</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias veniam officia est inventore suscipit id nesciunt enim quae corporis, minima aperiam, totam, fugiat harum eligendi ullam ea. Voluptas, quia error.</p>
+    <h2>Subtitulos do execicio</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia commodi fuga optio similique quod assumenda ad, modi dicta, repellat eos pariatur sed magni totam corporis repellendus hic illo quibusdam architecto?</p>
+</body>
+</html>

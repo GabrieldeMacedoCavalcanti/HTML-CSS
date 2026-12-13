@@ -1,0 +1,90 @@
+@charset "utf-8";
+@font-face {
+    font-family: Oswald ;
+    src: url(pacote-projeto-d010/fontes/Oswald/Oswald-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: idroid;
+    src: url(pacote-projeto-d010/fontes/idroid.otf);
+}
+
+
+  body{
+            background-color: #84E1AD;
+            margin: 0%;   
+        }
+        header{
+            height: 180px;
+           background-image: linear-gradient(to top, #124e28, #358351, #69bd87);
+        }
+        header > h1{
+            font-family: "Oswald", sans-serif;
+            font-weight: normal;
+            margin-top: 0%;
+            padding-top: 15px;
+            text-align: center;
+            color: white;
+        }
+        header > p{
+            font-family: "Oswald", sans-serif;
+            font-weight: normal;
+            color: white;
+            text-align: center;
+        }
+        nav{
+            font-family: "Oswald", sans-serif;
+            font-weight: normal;
+        }
+        nav > a{
+            color: white;
+            text-decoration: none;
+            padding: 8px;
+        }
+        nav a:hover{
+            background-color: white;
+            color: #124e28;
+            border-radius: 2px;
+        }
+        main{
+            background-color: white;
+            width: 950px;
+            margin: auto;
+        }
+        section{
+            padding: 15px;
+        }
+        section#conteudoprincipal > h1{
+            font-family: "idroid";
+            color:#358351;
+            margin-top: 0%; 
+        }
+        section#conteudoprincipal > h2{
+             font-family: "idroid";
+            color: #358351;
+        }
+        section > img{
+            display: block;
+            margin: auto;
+            max-width: 100%;
+        } 
+        section#video{
+            background-color: #124e28;
+        }
+        section#extra{
+            margin: 10px auto;
+            padding: 0%;
+            background-color: #7ab38e;
+            height: 500px;
+            width: 910px;
+            border-radius: 8px;
+        }
+        section#extra > h2{
+            margin: 0px;
+            padding: 5px 5px 5px 10px;
+            background-color: #82df91;
+            border-radius: 5px;
+        }
+        section#extra > p{
+            text-align: center;
+            padding: 5px;
+        }
